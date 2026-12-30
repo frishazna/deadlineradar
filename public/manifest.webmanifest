@@ -1,0 +1,18 @@
+{
+  "name": "DeadlineRadar — Radar Tugas Mahasiswa",
+  "short_name": "DeadlineRadar",
+  "description": "Satukan deadline tugas dari kalender CeLOE (.ics) dan pesan WhatsApp ke satu radar prioritas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
